@@ -1,0 +1,83 @@
+2025-03-19 22:12:00 [customer.views] INFO: Accessing customer home page.
+2025-03-19 22:12:09 [customer.views] INFO: Customer logged out.
+2025-03-19 22:12:10 [customer.views] INFO: Customer login attempted.
+2025-03-20 21:41:03 [customer.views] INFO: Customer login attempted.
+2025-03-20 21:41:18 [customer.views] INFO: Customer login attempted.
+2025-03-20 21:41:18 [customer.views] WARNING: Invalid login credentials.
+2025-03-20 21:41:23 [customer.views] INFO: Customer login attempted.
+2025-03-20 21:41:23 [customer.views] INFO: Customer logged in successfully.
+2025-03-20 21:41:23 [customer.views] INFO: Accessing customer home page.
+2025-03-20 21:41:27 [customer.views] INFO: Retrieved 1 orders for customer_id: d93fb6c0-37c7-428e-a225-d5c2843ef11c
+2025-03-20 21:41:29 [customer.views] INFO: Accessing customer home page.
+2025-03-20 21:41:30 [customer.views] INFO: Accessing restaurant menu.
+2025-03-20 21:41:36 [customer.views] INFO: Checkout session created: cs_test_b1Te2RdeQRGMl7unGDuIwfwcwcdfdGYvBA52AmioTaXW2gVcEaBz18fkQ2
+2025-03-20 21:41:54 [customer.views] INFO: Retrieving Stripe session for session_id: cs_test_b1Te2RdeQRGMl7unGDuIwfwcwcdfdGYvBA52AmioTaXW2gVcEaBz18fkQ2
+2025-03-20 21:41:54 [customer.views] INFO: order stored successfully in DynamoDB.
+2025-03-20 21:41:54 [customer.views] INFO: Order sent to SQS: {'MD5OfMessageBody': '51e0e5473b469867e263c26f40c70bd5', 'MessageId': 'd124d95f-d3f4-48b9-94ce-396b53303e42', 'ResponseMetadata': {'RequestId': '9618c5cb-524f-5eb4-9e93-a59ddfadb1de', 'HTTPStatusCode': 200, 'HTTPHeaders': {'x-amzn-requestid': '9618c5cb-524f-5eb4-9e93-a59ddfadb1de', 'date': 'Thu, 20 Mar 2025 21:41:54 GMT', 'content-type': 'application/x-amz-json-1.0', 'content-length': '106', 'connection': 'keep-alive'}, 'RetryAttempts': 0}}
+2025-03-20 21:41:59 [customer.views] INFO: Accessing customer home page.
+2025-03-20 21:44:57 [customer.views] INFO: Accessing restaurant menu.
+2025-03-20 21:45:00 [customer.views] INFO: Checkout session created: cs_test_a1v9mWOhjGBWbcvSz15D5IpRueKHqkMeN1bf8PaS0lsIu71i5NQoD0X6XU
+2025-03-20 21:45:47 [customer.views] INFO: Retrieving Stripe session for session_id: cs_test_a1v9mWOhjGBWbcvSz15D5IpRueKHqkMeN1bf8PaS0lsIu71i5NQoD0X6XU
+2025-03-20 21:45:47 [customer.views] INFO: order stored successfully in DynamoDB.
+2025-03-20 21:45:47 [customer.views] INFO: Order sent to SQS: {'MD5OfMessageBody': 'a4a2f7c579e27759dc987d9109dda369', 'MessageId': '0c34a7e7-26e7-4c31-942e-0ff01bd4c2b9', 'ResponseMetadata': {'RequestId': '5c60a47e-986d-5272-81bb-c42816a63631', 'HTTPStatusCode': 200, 'HTTPHeaders': {'x-amzn-requestid': '5c60a47e-986d-5272-81bb-c42816a63631', 'date': 'Thu, 20 Mar 2025 21:45:47 GMT', 'content-type': 'application/x-amz-json-1.0', 'content-length': '106', 'connection': 'keep-alive'}, 'RetryAttempts': 0}}
+2025-03-20 21:45:49 [customer.views] INFO: Accessing customer home page.
+2025-03-20 21:58:20 [customer.views] INFO: Accessing restaurant menu.
+2025-03-20 21:58:23 [customer.views] INFO: Checkout session created: cs_test_a1XWJrNtpliOs8NVvesbqqSFz2c8VGsCi9zvKWAw43GdzZJ6zqz7pr4vVI
+2025-03-20 21:58:46 [customer.views] INFO: Retrieving Stripe session for session_id: cs_test_a1XWJrNtpliOs8NVvesbqqSFz2c8VGsCi9zvKWAw43GdzZJ6zqz7pr4vVI
+2025-03-20 21:58:46 [customer.views] INFO: order stored successfully in DynamoDB.
+2025-03-20 21:58:46 [customer.views] INFO: Order sent to SQS: {'MD5OfMessageBody': '2541e1197fcbbcc03f8581ff5f628f8b', 'MessageId': 'fe69fcf4-956d-46a8-a455-24d96aa09ed1', 'ResponseMetadata': {'RequestId': 'b57428aa-1df1-5870-a6ed-48fc8c278af5', 'HTTPStatusCode': 200, 'HTTPHeaders': {'x-amzn-requestid': 'b57428aa-1df1-5870-a6ed-48fc8c278af5', 'date': 'Thu, 20 Mar 2025 21:58:46 GMT', 'content-type': 'application/x-amz-json-1.0', 'content-length': '106', 'connection': 'keep-alive'}, 'RetryAttempts': 0}}
+2025-03-20 21:59:04 [customer.views] INFO: Accessing customer home page.
+2025-03-20 22:02:37 [customer.views] INFO: Accessing restaurant menu.
+2025-03-20 22:02:41 [customer.views] INFO: Checkout session created: cs_test_a1VDJkKqvmSshn9SBCvIdxSzyFjsCSWzlncWOUauiBqJWT59ZVpIcbn6aO
+2025-03-20 22:02:58 [customer.views] INFO: Retrieving Stripe session for session_id: cs_test_a1VDJkKqvmSshn9SBCvIdxSzyFjsCSWzlncWOUauiBqJWT59ZVpIcbn6aO
+2025-03-20 22:02:59 [customer.views] INFO: order stored successfully in DynamoDB.
+2025-03-20 22:02:59 [customer.views] INFO: Order sent to SQS: {'MD5OfMessageBody': '988fe4fb3e4f8209bc097811fe26480f', 'MessageId': '6702d1ba-fd26-4e4c-b166-8ed17820b040', 'ResponseMetadata': {'RequestId': '25108e6b-a82b-5533-ae50-ee3d3af8a1f5', 'HTTPStatusCode': 200, 'HTTPHeaders': {'x-amzn-requestid': '25108e6b-a82b-5533-ae50-ee3d3af8a1f5', 'date': 'Thu, 20 Mar 2025 22:02:59 GMT', 'content-type': 'application/x-amz-json-1.0', 'content-length': '106', 'connection': 'keep-alive'}, 'RetryAttempts': 0}}
+2025-03-20 22:03:02 [customer.views] INFO: Accessing customer home page.
+2025-03-20 22:03:21 [customer.views] INFO: Customer logged out.
+2025-03-20 22:03:21 [customer.views] INFO: Customer login attempted.
+2025-03-20 22:03:26 [customer.views] INFO: Customer signup attempted.
+2025-03-20 22:03:41 [customer.views] INFO: Customer signup attempted.
+2025-03-20 22:03:41 [customer.views] INFO: Customer signed up successfully.
+2025-03-20 22:03:41 [customer.views] INFO: Customer login attempted.
+2025-03-20 22:04:05 [customer.views] INFO: Customer login attempted.
+2025-03-20 22:04:05 [customer.views] INFO: Customer logged in successfully.
+2025-03-20 22:04:05 [customer.views] INFO: Accessing customer home page.
+2025-03-20 22:04:32 [customer.views] INFO: Retrieved 0 orders for customer_id: 68c9df70-7a4f-413b-90b9-2c833813d38d
+2025-03-20 22:04:37 [customer.views] INFO: Accessing customer home page.
+2025-03-20 22:04:41 [customer.views] INFO: Customer logged out.
+2025-03-20 22:04:41 [customer.views] INFO: Customer login attempted.
+2025-03-20 22:09:20 [customer.views] INFO: Customer login attempted.
+2025-03-20 22:09:27 [customer.views] INFO: Customer login attempted.
+2025-03-20 22:09:27 [customer.views] INFO: Customer logged in successfully.
+2025-03-20 22:09:27 [customer.views] INFO: Accessing customer home page.
+2025-03-20 22:09:28 [customer.views] INFO: Retrieved 5 orders for customer_id: d93fb6c0-37c7-428e-a225-d5c2843ef11c
+2025-03-20 22:11:16 [customer.views] INFO: Accessing customer home page.
+2025-03-20 22:11:17 [customer.views] INFO: Accessing restaurant menu.
+2025-03-20 22:11:42 [customer.views] INFO: Retrieved 5 orders for customer_id: d93fb6c0-37c7-428e-a225-d5c2843ef11c
+2025-03-20 22:11:47 [customer.views] INFO: Retrieved 5 orders for customer_id: d93fb6c0-37c7-428e-a225-d5c2843ef11c
+2025-03-20 22:11:54 [customer.views] INFO: Accessing customer home page.
+2025-03-31 12:12:37 [customer.views] INFO: Customer login attempted.
+2025-03-31 12:12:43 [customer.views] INFO: Customer login attempted.
+2025-03-31 12:12:43 [customer.views] INFO: Customer logged in successfully.
+2025-03-31 12:12:43 [customer.views] INFO: Accessing customer home page.
+2025-03-31 12:12:45 [customer.views] INFO: Retrieved 5 orders for customer_id: d93fb6c0-37c7-428e-a225-d5c2843ef11c
+2025-03-31 12:12:49 [customer.views] INFO: Retrieved 5 orders for customer_id: d93fb6c0-37c7-428e-a225-d5c2843ef11c
+2025-03-31 12:12:51 [customer.views] INFO: Accessing customer home page.
+2025-03-31 12:12:54 [customer.views] INFO: Accessing restaurant menu.
+2025-03-31 12:13:28 [customer.views] INFO: Checkout session created: cs_test_b1C2mCDOVMqcQ49woYcBYcS1E0A4nX8qyROIJfz06pVnMfsWwdpATPwMa2
+2025-03-31 12:13:49 [customer.views] INFO: Retrieving Stripe session for session_id: cs_test_b1C2mCDOVMqcQ49woYcBYcS1E0A4nX8qyROIJfz06pVnMfsWwdpATPwMa2
+2025-03-31 12:13:50 [customer.views] INFO: order stored successfully in DynamoDB.
+2025-03-31 12:13:50 [customer.views] INFO: Order sent to SQS: {'MD5OfMessageBody': 'a4c4dc71e3c2987020e7c36f2887ce3e', 'MessageId': 'fe934809-48b7-4ffd-a7e0-7dc5a521f999', 'ResponseMetadata': {'RequestId': 'ddb4caeb-47e6-531a-ad7a-aa8fced8c679', 'HTTPStatusCode': 200, 'HTTPHeaders': {'x-amzn-requestid': 'ddb4caeb-47e6-531a-ad7a-aa8fced8c679', 'date': 'Mon, 31 Mar 2025 12:13:50 GMT', 'content-type': 'application/x-amz-json-1.0', 'content-length': '106', 'connection': 'keep-alive'}, 'RetryAttempts': 0}}
+2025-03-31 12:13:56 [customer.views] INFO: Accessing customer home page.
+2025-03-31 12:16:54 [customer.views] INFO: Accessing restaurant menu.
+2025-03-31 12:16:58 [customer.views] INFO: Checkout session created: cs_test_b16ZoAu7MZ4yzAtx2ejBOifAgbDjbBcKSXELk5L675ExbKoSEs43VsFJRc
+2025-03-31 12:17:20 [customer.views] INFO: Retrieving Stripe session for session_id: cs_test_b16ZoAu7MZ4yzAtx2ejBOifAgbDjbBcKSXELk5L675ExbKoSEs43VsFJRc
+2025-03-31 12:17:20 [customer.views] INFO: order stored successfully in DynamoDB.
+2025-03-31 12:17:20 [customer.views] INFO: Order sent to SQS: {'MD5OfMessageBody': '0c8c0acf1c89bec329cc2d20b0ec1147', 'MessageId': '2303067a-2daf-4459-86e0-f5a5773006bc', 'ResponseMetadata': {'RequestId': 'b3939236-26dc-55b9-bdb2-f252accc679a', 'HTTPStatusCode': 200, 'HTTPHeaders': {'x-amzn-requestid': 'b3939236-26dc-55b9-bdb2-f252accc679a', 'date': 'Mon, 31 Mar 2025 12:17:20 GMT', 'content-type': 'application/x-amz-json-1.0', 'content-length': '106', 'connection': 'keep-alive'}, 'RetryAttempts': 0}}
+2025-03-31 12:17:24 [customer.views] INFO: Accessing customer home page.
+2025-03-31 12:21:52 [customer.views] INFO: Accessing restaurant menu.
+2025-03-31 12:22:00 [customer.views] INFO: Checkout session created: cs_test_b181hC25L77Sju3GyZ9ym1M8pqkp7zUeTX0DXawXtiOBKLpB3B6eziazLv
+2025-03-31 12:22:25 [customer.views] INFO: Retrieving Stripe session for session_id: cs_test_b181hC25L77Sju3GyZ9ym1M8pqkp7zUeTX0DXawXtiOBKLpB3B6eziazLv
+2025-03-31 12:22:25 [customer.views] INFO: order stored successfully in DynamoDB.
+2025-03-31 12:22:25 [customer.views] INFO: Order sent to SQS: {'MD5OfMessageBody': 'a3184ecb114de1e2832bd1bfeb5421d7', 'MessageId': '5c20096f-2b3e-4fff-a536-c362abcc3585', 'ResponseMetadata': {'RequestId': '4dbb085f-f0f7-52f7-9a76-683b7bb61848', 'HTTPStatusCode': 200, 'HTTPHeaders': {'x-amzn-requestid': '4dbb085f-f0f7-52f7-9a76-683b7bb61848', 'date': 'Mon, 31 Mar 2025 12:22:25 GMT', 'content-type': 'application/x-amz-json-1.0', 'content-length': '106', 'connection': 'keep-alive'}, 'RetryAttempts': 0}}
+2025-03-31 12:25:26 [customer.views] INFO: Accessing customer home page.

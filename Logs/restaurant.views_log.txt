@@ -1,0 +1,14 @@
+2025-03-16 12:49:19 [restaurant.views] DEBUG:  Restaurant : dominos@gmail.com logged in at 2025-03-16 12:49:19.041085 
+2025-03-16 14:10:51 [restaurant.views] DEBUG:  Restaurant : dominos@gmail.com logged in at 2025-03-16 14:10:51.140533 
+2025-03-16 16:19:57 [restaurant.views] DEBUG:  Restaurant : dominos@gmail.com logged in at 2025-03-16 16:19:57.910257 
+2025-03-19 22:11:34 [restaurant.views] INFO: Customer login attempted.
+2025-03-19 22:11:39 [restaurant.views] INFO: Customer login attempted.
+2025-03-19 22:11:39 [restaurant.views] INFO: Customer logged in successfully.
+2025-03-19 22:11:39 [restaurant.views] INFO: Accessing customer home page.
+2025-03-20 00:06:21 [restaurant.views] DEBUG:  Restaurant : dominos@gmail.com logged in at 2025-03-20 00:06:21.374605 
+2025-03-20 22:04:55 [restaurant.views] DEBUG:  Restaurant : dominos@gmail.com logged in at 2025-03-20 22:04:55.189966 
+2025-03-20 22:09:14 [restaurant.views] INFO:  Restaurant : dominos@gmail.com logged out at 2025-03-20 22:09:14.121033 
+2025-03-31 12:08:38 [restaurant.views] ERROR:  Restaurant : suyog.rajesh02@gmail.com Invalid Email or Password 
+2025-03-31 12:08:46 [restaurant.views] DEBUG:  Restaurant : dominos@gmail.com logged in at 2025-03-31 12:08:46.842864 
+2025-03-31 12:10:02 [restaurant.views] INFO: lambda response : {'ResponseMetadata': {'RequestId': '479b2759-44c2-496a-8160-0dc94b84250c', 'HTTPStatusCode': 202, 'HTTPHeaders': {'date': 'Mon, 31 Mar 2025 12:10:02 GMT', 'content-length': '0', 'connection': 'keep-alive', 'x-amzn-requestid': '479b2759-44c2-496a-8160-0dc94b84250c', 'x-amzn-remapped-content-length': '0', 'x-amzn-trace-id': 'root=1-67ea861a-3dec711e5ab40cc53535d763;parent=6147225ee2d6a507;sampled=0'}, 'RetryAttempts': 0}, 'StatusCode': 202, 'Payload': <botocore.response.StreamingBody object at 0x7fd0340afb80>} 
+2025-03-31 12:12:28 [restaurant.views] INFO:  Restaurant : dominos@gmail.com logged out at 2025-03-31 12:12:28.643916 

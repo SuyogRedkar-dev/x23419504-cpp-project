@@ -1,0 +1,19 @@
+{% extends 'restaurant/base.html' %}
+
+{% block content %}
+<div class="container mt-5">
+    <h2>Add New Offer</h2>
+    <form method="post">
+        {% csrf_token %}
+        <div class="form-group">
+            <label for="title">Offer Title:</label>
+            {{ form.title }}
+        </div>
+        <div class="form-group">
+            <label for="description">Offer Description:</label>
+            {{ form.description }}
+        </div>
+        <button type="submit" class="btn btn-primary">Add Offer</button>
+    </form>
+</div>
+{% endblock %}

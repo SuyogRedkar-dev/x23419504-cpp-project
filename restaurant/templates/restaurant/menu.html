@@ -1,0 +1,26 @@
+{% extends 'restaurant/base.html' %}
+{% block content %}
+    <div class="text-right mb-3">
+        <a href="{% url 'restaurant_menuItem' %}" class="btn btn-primary">Add Item</a>
+    </div>
+
+    <div class="row">
+        {% if menu %}
+            {% for menu_item in menu %}
+                <div class="col-md-4 mb-4">
+                    <div class="card">
+                        <img src="{{ menu_item.item_img }}" class="card-img-top" alt="{{ menu_item.name }}">
+                        <div class="card-body">
+                            <h5 class="card-title">{{ menu_item.name }}</h5>
+                            <p class="card-text">{{ menu_item.description }}</p>
+                            <a href="{% url 'edit_menuItem' menu_item.id %}" class="btn btn-warning">Edit</a>
+                            <a href="{% url 'delete_menuItem' menu_item.id %}" class="btn btn-danger" onclick="return confirm('Are you sure you want to delete this item?');">Delete</a>
+                        </div>
+                    </div>
+                </div>
+            {% endfor %}
+        {% else %}
+            <h1 class="text-center">No Items</h1>
+        {% endif %}
+    </div>
+{% endblock %}

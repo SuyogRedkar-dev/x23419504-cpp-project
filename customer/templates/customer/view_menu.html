@@ -1,0 +1,122 @@
+{% extends 'customer/base.html' %}
+{% block content %}
+<div class="row">
+    <input type="hidden" id="restaurant-id" value="{{ restaurant_id }}">
+    <input type="hidden" id="restaurant-name" value="{{ restaurant_name }}">
+    {% if menu %}
+        {% for item in menu %}
+            <div class="col-md-4 mb-4">
+                <div class="card">
+                    <img src="{{ item.item_img }}" class="card-img-top" alt="{{ item.item_img }}">
+                    <div class="card-body">
+                        <h5 class="card-title">{{ item.name }}</h5>
+                        <p class="card-text">{{ item.description }}</p>
+                        <p class="card-text">Є{{ item.price }}</p>
+
+                        <button class="btn btn-success add-to-cart" 
+                                item-id="{{ item.id }}" 
+                                item-name="{{ item.name }}" 
+                                item-price="{{ item.price }}">
+                            Add to Cart
+                        </button>
+                        <button class="btn btn-danger remove-from-cart d-none" 
+                                data-id="{{ item.id }}">
+                            Remove from Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+        {% endfor %}
+    {% else %}
+        <h1 class="text-center">No Items Found</h1>
+    {% endif %}
+</div>
+
+<div class="container mt-5">
+    <h2>Your Cart</h2>
+    <ul id="cart-items" class="list-group"></ul>
+    <h4 class="mt-3">Total: Є<span id="cart-total">0</span></h4>
+    <button class="btn btn-primary mt-3" id="checkout-btn">Pay</button>
+</div>
+
+<script>
+    let cart = {};
+
+    function updateCartDisplay() {
+        let cartList = document.getElementById("cart-items");
+        let totalAmount = 0;
+        cartList.innerHTML = "";
+
+        Object.values(cart).forEach(item => {
+            let listItem = document.createElement("li");
+            listItem.classList.add("list-group-item");
+            listItem.innerHTML = `${item.name} - Є${item.price} x ${item.quantity} 
+                <button class="btn btn-sm btn-danger float-right remove-from-cart" data-id="${item.id}">Remove</button>`;
+            cartList.appendChild(listItem);
+            totalAmount += item.price * item.quantity;
+            
+        });
+
+        document.getElementById("cart-total").innerText = totalAmount.toFixed(2);;
+    }
+
+    document.querySelectorAll(".add-to-cart").forEach(button => {
+        button.addEventListener("click", function() {
+            let itemId = this.getAttribute("item-id");
+            let itemName = this.getAttribute("item-name");
+            let itemPrice = parseFloat(this.getAttribute("item-price"));
+
+            if (cart[itemId]) {
+                cart[itemId].quantity += 1;
+            } else {
+                cart[itemId] = { id: itemId, name: itemName, price: itemPrice, quantity: 1 };
+            }
+
+            updateCartDisplay();
+            this.nextElementSibling.classList.remove("d-none");
+        });
+    });
+
+    document.addEventListener("click", function(event) {
+        if (event.target.classList.contains("remove-from-cart")) {
+            let itemId = event.target.getAttribute("data-id");
+            if (cart[itemId]) {
+                cart[itemId].quantity -= 1;
+                if (cart[itemId].quantity <= 0) {
+                    delete cart[itemId];
+                    event.target.classList.add("d-none");
+                }
+            }
+            updateCartDisplay();
+        }
+    });
+
+ document.getElementById("checkout-btn").addEventListener("click", function() {
+    if (Object.keys(cart).length === 0) {
+        alert("Your cart is empty!");
+        return;
+    }
+    
+    let restaurantId = document.getElementById("restaurant-id").value;
+    let restaurantName = document.getElementById("restaurant-name").value;
+
+    fetch("{% url 'create_checkout_session' %}", {
+        method: "POST",
+        headers: {
+            "Content-Type": "application/json",
+            "X-CSRFToken": "{{ csrf_token }}"
+        },
+        body: JSON.stringify({ cart: cart, restaurant_id: restaurantId, restaurant_name:restaurantName})
+    })
+    .then(response => response.json())
+    .then(data => {
+        if (data.session_id) {
+            window.location.href = data.checkout_url;
+        } else {
+            alert("Error redirecting to payment.");
+        }
+    });
+});
+
+</script>
+{% endblock %}

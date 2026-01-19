@@ -1,0 +1,8 @@
+{% extends 'customer/base.html' %}
+{% block content %}
+    <div class="container text-center">
+        <h2>Payment Successful</h2>
+        <p>Your order has been placed successfully.</p>
+        <a href="{% url 'customer_home' %}" class="btn btn-primary">Back to Home</a>
+    </div>
+{% endblock %}

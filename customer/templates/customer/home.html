@@ -1,0 +1,22 @@
+{% extends 'customer/base.html' %}
+{% block content %}
+    <div class="row">
+        {% if restaurant %}
+            {% for item in restaurant %}
+                <div  class="col-md-4 mb-4">
+                    <a href="{% url 'view_menu' restaurant_id=item.id %}">
+                    <div  class="card">
+                        <img src="{{ item.profile }}" class="card-img-top" alt="{{ item.profile }}">
+                        <div class="card-body">
+                            <h5 class="card-title">{{ item.name }}</h5>
+                            <p class="card-text">{{ item.address }}</p>
+                        </div>
+                    </div>
+                    </a>
+                </div>
+            {% endfor %}
+        {% else %}
+            <h1 class="text-center">No Restaurant Found</h1>
+        {% endif %}
+    </div>
+{% endblock %}
